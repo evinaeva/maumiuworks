@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Air Traffic Control Games for Android (Arcade, Radar, Tycoon) — Maumiu Works</title>
+<title>Air Traffic Control Games for Android (Arcade, Radar, Tycoon)</title>
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/favicon.svg">
 <link rel="stylesheet" href="/fonts/fonts.css">
@@ -28,7 +28,7 @@ a{color:var(--cyan);text-decoration:none}a:hover{color:var(--cyan-hi)}
 .crumbs .here{color:var(--soft);overflow:hidden;text-overflow:ellipsis}
 .nav{display:flex;gap:.4rem;margin:0 auto}.nav a{color:var(--fg);font:500 15px Montserrat,"Open Sans",sans-serif;padding:8px 12px}.nav a:hover{color:var(--cyan-hi)}
 .tools{display:flex;align-items:center;gap:.8rem;margin-inline-start:auto;flex-shrink:0}
-.flag{display:inline-block;width:24px;height:16px;flex:none;vertical-align:middle}
+.flag{display:inline-block;width:24px;height:16px;flex:none;vertical-align:middle;background:center/contain no-repeat}
 .langs{position:relative}
 .langs summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.35rem;min-height:44px;min-width:44px;justify-content:center;padding:0 .35rem}
 .langs summary::-webkit-details-marker{display:none}
@@ -138,7 +138,7 @@ footer{background:var(--bar);border-top:1px solid var(--bar-line)}
 <p>PlaneFlow is an arcade game, not a pilot game and not a radar sim. You play the airport's dispatcher: draw a route for each plane, land it, route it to a hangar for the jobs on its list, such as fuel, passenger boarding and repairs, and clear it for takeoff. Each serviced plane earns money, and a delayed flight pays less. During a level you can spend that money to open another hangar, buy an extra runway or upgrade a hangar so it works faster.</p>
 <p>There are 16 campaign levels, each with its own goal and up to 3 stars. Rush hour brings an extra wave of arrivals, VIP flights pay more but are less patient, and medical aircraft need priority. On harder levels, up to a couple dozen planes can be in the air and on the field at once. After the campaign, survival mode is an endless run ranked on a global leaderboard, and seasonal leagues go from Bronze to Diamond. There are more than 30 medals plus Google Play Games achievements, and autosave and cloud saves keep your progress. Leaderboards and leagues need an internet connection; the campaign does not.</p>
 <p>If you want the flow of an airport rather than the procedures of a radar room, it belongs on your shortlist next to Air Control 2 and Mini Airways. If you want headings and altitudes, choose Endless ATC or Approach Control: Remastered instead.</p>
-<aside class="cta" aria-label="PlaneFlow"><img src="/planeflow/img/icon.webp" alt="" width="64" height="64" loading="lazy"><div class="t"><strong>PlaneFlow for Android</strong><span>Arcade air traffic control game: draw routes to land, service and launch planes.</span></div><div class="b"><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.planeflow.game" rel="noopener">Google Play</a><a class="more" href="/planeflow/">About PlaneFlow</a></div></aside><h2 id="sources">Sources</h2>
+<aside class="cta" aria-label="PlaneFlow"><img src="/planeflow/img/icon.webp" alt="PlaneFlow" width="64" height="64" loading="lazy"><div class="t"><strong>PlaneFlow for Android</strong><span>Arcade air traffic control game: draw routes to land, service and launch planes.</span></div><div class="b"><a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.planeflow.game" rel="noopener">Google Play</a><a class="more" href="/planeflow/">About PlaneFlow</a></div></aside><h2 id="sources">Sources</h2>
 <ul><li><a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html" rel="noopener">FAA Aeronautical Information Manual, Chapter 4, Section 3: Airport Operations</a>: ground control and local (tower) control roles.</li><li>Google Play listings of each game named above, checked on November 26, 2026, for title, developer, features and whether the game is paid.</li><li><a href="https://play.google.com/store/apps/details?id=com.planeflow.game" rel="noopener">PlaneFlow on Google Play</a>: the game's features as listed by its developer.</li></ul>
 <h2 id="questions-and-answers">Questions and answers</h2>
 <h3 id="what-is-the-most-realistic-air-traffic-control-game-on-andro">What is the most realistic air traffic control game on Android?</h3>
@@ -156,6 +156,6 @@ if(!/^[a-z]{2,3}(-[A-Z]{2})?$/.test(l))l=l.split("-")[0].toLowerCase();if(!/^[a-
 var k=p.length?p[0]:"catalog";if((k==="guides"||k==="tools")&&p[1])k=k.slice(0,-1)+"_"+p[1];if(p.indexOf("privacy")>0)k+="_privacy";if(p.indexOf("delete-account")>0)k+="_delete";
 k=k.replace(/[^a-z0-9]+/gi,"_").toLowerCase().slice(0,40);var s={};s[k]=1;
 fetch("https://stats.jevgenia.com/v1/collect",{method:"POST",mode:"cors",credentials:"omit",keepalive:true,
-headers:{"Content-Type":"application/json"},body:JSON.stringify({v:1,app:"maumiuworks-site",days:[{day:new Date().toISOString().slice(0,10),ver:"web",lang:l,screen:s}]})}).catch(function(){})}catch(e){}})();</script><script defer src="/search.js?v=9983535c"></script>
+headers:{"Content-Type":"application/json"},body:JSON.stringify({v:1,app:"maumiuworks-site",days:[{day:new Date().toISOString().slice(0,10),ver:"web",lang:l,screen:s}]})}).catch(function(){})}catch(e){}})();</script><script defer src="/search.js?v=a736843f"></script>
 <script>document.addEventListener('click',function(e){document.querySelectorAll('details.langs[open]').forEach(function(d){if(!d.contains(e.target))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.langs[open]').forEach(function(d){d.open=false;d.querySelector('summary').focus()})})</script>
 </body></html>
