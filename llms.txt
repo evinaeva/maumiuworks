@@ -14,6 +14,7 @@ Each app page has the full description, screenshots, a Questions and answers sec
 
 ## Games
 
+- [Dumpling Pets](https://maumiuworks.com/dumpling-pets/): Make dumplings, steam them and squish the cute pet inside! A cozy DIY ASMR game. Google Play: https://play.google.com/store/apps/details?id=com.maumiuworks.dumplingpets
 - [Night Nest](https://maumiuworks.com/night-nest/): Sneak into the dark forest, steal glowing monster eggs and hatch night creatures. Google Play: https://play.google.com/store/apps/details?id=com.maumiuworks.nightnest
 - [Oddly Satisfying Restoration](https://maumiuworks.com/oddly-satisfying/): Cleaning games with ASMR: restore & repair old things. No timers, play offline. Google Play: https://play.google.com/store/apps/details?id=com.jevgenia.oddlysatisfying
 - [PlaneFlow](https://maumiuworks.com/planeflow/): Arcade air traffic control game: draw routes to land, service and launch planes. Google Play: https://play.google.com/store/apps/details?id=com.planeflow.game
