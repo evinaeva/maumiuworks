@@ -139,16 +139,6 @@
   }
  },
  {
-  "slug": "how-to-keep-livestock-health-records",
-  "title": "How to Keep Livestock Health Records (What to Record and Why)",
-  "h1": "How to keep livestock health records",
-  "description": "Log each animal's ID and every treatment: product, batch, dose, date, who gave it and withdrawal end date. UK and EU rules: keep 5 years or more.",
-  "app": "portfolio-app",
-  "updated": "2026-11-26",
-  "tools": [],
-  "langs": {}
- },
- {
   "slug": "how-to-learn-morse-code-by-ear",
   "title": "How to Learn Morse Code by Ear (Koch, Farnsworth, Daily Plan)",
   "h1": "How to learn Morse code by ear",
@@ -296,16 +286,6 @@
   "langs": {}
  },
  {
-  "slug": "soccer-tactics-board-how-to-explain-plays",
-  "title": "How to Explain Soccer Plays With a Tactics Board",
-  "h1": "How to use a soccer tactics board to explain plays",
-  "description": "Show one idea per board, move it step by step, keep the same arrows, then practice it on the field. Formations, pressing, set pieces, a sample plan.",
-  "app": "tactic-board",
-  "updated": "2026-11-26",
-  "tools": [],
-  "langs": {}
- },
- {
   "slug": "swiss-system-tournament-explained",
   "title": "Swiss System Tournament Explained (Pairing, Rounds, Buchholz)",
   "h1": "Swiss system tournament explained",
@@ -367,15 +347,5 @@
     "description": "İsviçre sisteminde her turda eşit puanlılar eşleşir, kimse aynı rakiple iki kez oynamaz ve elenmez. Yaklaşık log2 N tur oynanır, eşitliği Buchholz bozar."
    }
   }
- },
- {
-  "slug": "voltage-drop-calculation-explained",
-  "title": "Voltage Drop Calculation Explained (Formula and Worked Example)",
-  "h1": "How to calculate voltage drop",
-  "description": "Single-phase VD = 2 × K × I × L ÷ CM; three-phase uses 1.732. K is 12.9 for copper, 21.2 for aluminum. Worked examples in AWG and mm².",
-  "app": "electric-toolkit",
-  "updated": "2026-11-26",
-  "tools": [],
-  "langs": {}
  }
 ]
